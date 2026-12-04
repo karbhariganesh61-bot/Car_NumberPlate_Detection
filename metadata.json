@@ -1,0 +1,6 @@
+{
+  "name": "PlateVision ANPR",
+  "description": "Automatic Number Plate Recognition workstation for extracting vehicle license plates from images, video streams, and camera feeds, paired with a Python OpenCV, YOLO, and EasyOCR/Tesseract pipeline.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
